@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.068,
+  "time": 0.067,
   "errors": [],
   "tasks": [
     {
@@ -52,10 +52,10 @@
         "scheme": "file",
         "title": "Arquivos dos Convênios de Entrada e Instrumentos Congêneres",
         "stats": {
-          "hash": "dd0315b65130df965e500bf8a4e3eaf6",
-          "bytes": 389973,
+          "hash": "4d86e2aff8361274c1e2fa7fb3c4323d",
+          "bytes": 397310,
           "fields": 6,
-          "rows": 2366
+          "rows": 2404
         }
       },
       "time": 0.056,
